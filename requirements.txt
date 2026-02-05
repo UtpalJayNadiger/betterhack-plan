@@ -1,0 +1,4 @@
+claude-code-sdk
+fastapi
+uvicorn[standard]
+pydantic>=2.0
